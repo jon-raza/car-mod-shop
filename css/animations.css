@@ -1,0 +1,18 @@
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes neonPulse {
+    0% {
+        box-shadow: 0 0 10px rgba(0,247,255,0.4);
+    }
+    100% {
+        box-shadow: 0 0 30px rgba(0,247,255,1);
+    }
+}
+
+.card:hover,
+.price-card:hover {
+    animation: neonPulse 1.2s infinite alternate;
+}

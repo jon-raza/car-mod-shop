@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Gallery | NitroMod Garage</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body> <!-- Navigation -->
+    <nav class="navbar neon-border-bottom">
+        <div class="container nav-container"> <a href="index.html" class="logo"> <span class="logo-text">Nitro<span
+                        class="neon-blue">Mod</span></span> <span class="logo-subtitle">GARAGE</span> </a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="services.html" class="nav-link"><i class="fas fa-tools"></i> Services</a></li>
+                <li><a href="gallery.html" class="nav-link active"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="why-us.html" class="nav-link"><i class="fas fa-star"></i> Why Us</a></li>
+                <li><a href="pricing.html" class="nav-link"><i class="fas fa-tags"></i> Pricing</a></li>
+                <li><a href="contact.html" class="nav-link"><i class="fas fa-phone-alt"></i> Contact</a></li>
+                <li><a href="#" class="nav-cta neon-btn">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title neon-text-green">Project <span class="neon-blue">Gallery</span></h1>
+            <p class="page-subtitle">Showcase of our finest custom builds and modifications</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters section-padding">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="performance">Performance</button>
+                <button class="filter-btn" data-filter="wraps">Wraps & Paint</button>
+                <button class="filter-btn" data-filter="suspension">Suspension</button>
+                <button class="filter-btn" data-filter="audio">Audio & Interior</button>
+                <button class="filter-btn" data-filter="lighting">Lighting</button>
+                <button class="filter-btn" data-filter="wheels">Wheels</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid-section section-padding">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Project 1 -->
+                <div class="gallery-item" data-category="performance">
+                    <div class="gallery-image">
+                        <img src="https://i.ytimg.com/vi/OsoeYYhae5g/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCb1ZJqUvrE8W_C6ZQqIP-cAqwp3w" alt="BMW M4 Performance Build">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">BMW M4 Performance Build</h3>
+                            <p class="gallery-category">Performance</p>
+                            <button class="gallery-view-btn" data-id="1">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="gallery-item" data-category="wraps">
+                    <div class="gallery-image">
+                        <img src="https://i.ytimg.com/vi/m2kTJ2H9yg8/maxresdefault.jpg" alt="Audi R8 Custom Wrap">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Audi R8 Custom Wrap</h3>
+                            <p class="gallery-category">Wraps & Paint</p>
+                            <button class="gallery-view-btn" data-id="2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="gallery-item" data-category="suspension">
+                    <div class="gallery-image">
+                        <img src="https://www.topgear.com/sites/default/files/news-listicle/image/2_80.jpg" alt="Nissan GTR Track Setup">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Nissan GTR Track Setup</h3>
+                            <p class="gallery-category">Suspension</p>
+                            <button class="gallery-view-btn" data-id="3">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="gallery-item" data-category="audio">
+                    <div class="gallery-image">
+                        <img src="https://i0.wp.com/futurride.com/wp-content/uploads/2025/07/Mercedes-AMG-Concept-AMG-GT-XX-interior.jpg?fit=2000%2C1125&ssl=1" alt="Mercedes AMG Audio System">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Mercedes AMG Audio System</h3>
+                            <p class="gallery-category">Audio & Interior</p>
+                            <button class="gallery-view-btn" data-id="4">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="gallery-item" data-category="lighting">
+                    <div class="gallery-image">
+                        <img src="https://lightingtrendz.com/mm5/graphics/00000001/1/2010-2012%20Ford%20Mustang%20halo1.png" alt="Ford Mustang Custom Lighting">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Ford Mustang Custom Lighting</h3>
+                            <p class="gallery-category">Lighting</p>
+                            <button class="gallery-view-btn" data-id="5">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="gallery-item" data-category="wheels">
+                    <div class="gallery-image">
+                        <img src="https://robbreport.com/wp-content/uploads/2024/09/opener-w-DSC09137-Edit.jpg" alt="Porsche 911 Wheel Package">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Porsche 911 Wheel Package</h3>
+                            <p class="gallery-category">Wheels</p>
+                            <button class="gallery-view-btn" data-id="6">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="gallery-item" data-category="performance">
+                    <div class="gallery-image">
+                        <img src="https://www.johnkennedysubaru.com/blogs/5362/wp-content/uploads/2025/02/pexels-introspectivedsgn-17594691-scaled.jpg" alt="Subaru WRX STI Tuned">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Subaru WRX STI Tuned</h3>
+                            <p class="gallery-category">Performance</p>
+                            <button class="gallery-view-btn" data-id="7">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="gallery-item" data-category="wraps">
+                    <div class="gallery-image">
+                        <img src="https://www.wrapstyle.com/content/img_cache/1920x/1676029443-Toyota-Supra-Dragon-Wrap-Wrapstyle-02.jpeg" alt="Toyota Supra Matte Wrap">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Toyota Supra Matte Wrap</h3>
+                            <p class="gallery-category">Wraps & Paint</p>
+                            <button class="gallery-view-btn" data-id="8">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-load-more">
+                <button class="btn btn-outline" id="loadMore">Load More Projects</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-images">
+                    <div class="modal-main-image">
+                        <img src="assets/images/car1.jpg" alt="Project Image" id="modalMainImage">
+                    </div>
+                    <div class="modal-thumbnails">
+                        <img src="assets/images/car1.jpg" alt="Thumbnail" class="modal-thumbnail active">
+                        <img src="assets/images/car2.jpg" alt="Thumbnail" class="modal-thumbnail">
+                        <img src="assets/images/car3.jpg" alt="Thumbnail" class="modal-thumbnail">
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">BMW M4 Performance Build</h2>
+                    <div class="modal-category">
+                        <span class="category-badge" id="modalCategory">Performance</span>
+                        <span class="modal-date" id="modalDate">Completed: March 2023</span>
+                    </div>
+                    <p id="modalDescription">This BMW M4 underwent a comprehensive performance transformation including
+                        ECU remapping, custom exhaust system, suspension upgrades, and carbon fiber aerodynamic
+                        enhancements. The result is a vehicle with 30% more power and improved handling characteristics.
+                    </p>
+
+                    <div class="modal-details">
+                        <h3>Modifications Included:</h3>
+                        <ul id="modalMods">
+                            <li>ECU Remapping & Dyno Tuning</li>
+                            <li>Custom Cat-Back Exhaust System</li>
+                            <li>Adjustable Coilover Suspension</li>
+                            <li>Carbon Fiber Front Splitter</li>
+                            <li>Carbon Fiber Rear Diffuser</li>
+                            <li>Performance Brake Upgrade</li>
+                            <li>Custom Wheel & Tire Package</li>
+                        </ul>
+                    </div>
+
+                    <div class="modal-stats">
+                        <div class="stat">
+                            <span class="stat-value" id="modalPower">+30%</span>
+                            <span class="stat-label">Power Increase</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="modalTorque">+25%</span>
+                            <span class="stat-label">Torque Increase</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="modalTime">14</span>
+                            <span class="stat-label">Days</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Showcase -->
+    <section class="video-showcase section-padding bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title neon-border-title">Build <span class="neon-purple">Process</span></h2>
+                <p class="section-subtitle">See how we transform vehicles in our state-of-the-art facility</p>
+            </div>
+
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://blog.ecstuning.com/wp-content/uploads/2021/02/EngineScanning-335i-Full-8-1536x1024.jpg" alt="Performance Tuning Process">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3 class="video-title">Performance Tuning Process</h3>
+                    <p class="video-desc">See how we extract maximum power from engines</p>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://dynamaxwraps.com/wp-content/uploads/2024/09/Custom-Vehicle-Wrap-Installation-Dynamax-Wraps.jpg" alt="Custom Wrap Installation">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3 class="video-title">Custom Wrap Installation</h3>
+                    <p class="video-desc">Watch our experts install a full vehicle wrap</p>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://i0.wp.com/suspensionsecrets.co.uk/wp-content/uploads/2018/05/cover-image.jpg?resize=750%2C500&ssl=1" alt="Suspension Setup">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3 class="video-title">Suspension Setup</h3>
+                    <p class="video-desc">Precision suspension tuning for perfect handling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Inspired by Our <span class="neon-green">Work</span>?</h2>
+                <p class="cta-text">Let's discuss your custom modification project today.</p>
+                <a href="contact.html" class="btn neon-btn-pulse">Start Your Project</a>
+                <a href="services.html" class="btn btn-outline">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo footer-logo">
+                        <span class="logo-text">Nitro<span class="neon-blue">Mod</span></span>
+                        <span class="logo-subtitle">GARAGE</span>
+                    </a>
+                    <p class="footer-about">Premium car modification and performance tuning for enthusiasts who demand
+                        excellence.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="why-us.html">Why Choose Us</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#performance">Performance Tuning</a></li>
+                        <li><a href="services.html#wraps">Custom Wraps</a></li>
+                        <li><a href="services.html#suspension">Suspension Upgrades</a></li>
+                        <li><a href="services.html#audio">Audio Systems</a></li>
+                        <li><a href="services.html#wheels">Wheel & Tire Packages</a></li>
+                        <li><a href="services.html#lighting">Custom Lighting</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt neon-blue"></i> 123 Tuner Street, Auto City</p>
+                        <p><i class="fas fa-phone neon-green"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope neon-purple"></i> info@nitromodgarage.com</p>
+                        <p><i class="fas fa-clock neon-red"></i> Mon-Sat: 9am-7pm, Sun: 10am-4pm</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2023 NitroMod Garage. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
